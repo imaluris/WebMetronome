@@ -1,0 +1,87 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.app h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  color: #e5e7eb;
+}
+
+.play-button {
+  padding: 1rem 3rem;
+  border-radius: 999px;
+  border: none;
+  background-color: #f97316;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.play-button:hover {
+  background-color: #fb923c;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.app h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  color: #e5e7eb;
+}
+
+.play-button {
+  padding: 1rem 3rem;
+  border-radius: 999px;
+  border: none;
+  background-color: #f97316;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.play-button:hover {
+  background-color: #fb923c;
+}
+
+.tap-button {
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  border: 2px solid #4b5563;
+  background-color: transparent;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.tap-button:hover {
+  border-color: #f97316;
+  color: #f97316;
+}

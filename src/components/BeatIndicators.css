@@ -1,0 +1,23 @@
+.beat-indicators {
+  display: flex;
+  gap: 20px;
+}
+
+.beat-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #1f2937;
+  border: 2px solid #374151;
+  transition: background-color 0.05s, border-color 0.05s;
+}
+
+.beat-dot.active {
+  background-color: #ffffff;
+  border-color: #ffffff;
+}
+
+.beat-dot.accent {
+  background-color: #f97316;
+  border-color: #f97316;
+}

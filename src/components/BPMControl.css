@@ -1,0 +1,59 @@
+.bpm-control {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bpm-display {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bpm-number {
+  font-size: 4rem;
+  font-weight: bold;
+  width: 140px;
+  text-align: center;
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+}
+
+.bpm-number:focus {
+  border-bottom: 2px solid #f97316;
+}
+
+.bpm-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #4b5563;
+  background: transparent;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.bpm-btn:hover {
+  border-color: #f97316;
+  color: #f97316;
+}
+
+.bpm-slider {
+  width: 280px;
+  accent-color: #f97316;
+}
+
+.bpm-number::-webkit-inner-spin-button,
+.bpm-number::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.bpm-number {
+  -moz-appearance: textfield;
+}
